@@ -36,3 +36,61 @@ Maintainability is the ability to easily understand, modify, debug, and extend a
 ## Key Takeaway
 
 A good system design balances all nine principles to build applications that are scalable, performant, available, reliable, secure, cost-effective, and easy to maintain.
+
+
+# Day 02 – Understanding How the Internet Works 🌐
+
+## 1. What is the Internet?
+
+The Internet is a global network of interconnected devices that communicate and exchange information using standardized communication protocols. It allows computers, servers, and other devices to share data across the world.
+
+## 2. How Do Devices Connect to Each Other?
+
+Devices connect to the internet through networks using networking equipment such as routers, switches, and modems. They communicate using protocols like TCP/IP to send and receive data.
+
+## 3. What is an IP Address?
+
+An IP (Internet Protocol) address is a unique logical address assigned to a device or network interface to identify it and enable communication across networks. It helps data reach the correct destination.
+
+## 4. What is DNS (Domain Name System)?
+
+DNS works like the phonebook of the internet. It translates human-readable domain names (e.g., google.com) into IP addresses that computers use to locate servers.
+
+## 5. How Does a Domain Name Connect to an IP Address?
+
+When a user enters a domain name in a browser, DNS resolves that domain name to its corresponding IP address. The browser then uses that address to establish communication with the destination server.
+
+## 6. How Does Data Travel from Client to Server?
+
+When a client sends a request to a server, the data is divided into smaller units called packets. These packets travel through networks using routing mechanisms and are reassembled at the destination.
+
+## 7. How Does Data Travel from Server to Client?
+
+The server processes the client's request and sends a response back through the network in packets. The client receives and reassembles the packets to display the requested information.
+
+## 8. What is a Network Packet?
+
+A network packet is a small unit of data transmitted across a network. It contains information such as source and destination addresses, protocol details, and the actual data payload.
+
+## 9. What is a Public IP Address?
+
+A public IP address is an address used to identify a network or device on the public internet. It is generally assigned by an Internet Service Provider (ISP) and can be reached over the internet, subject to network and firewall rules.
+
+## 10. What is a Private IP Address?
+
+A private IP address is used for communication between devices within a private network, such as a home or office network. It is not directly routable over the public internet and commonly uses NAT (Network Address Translation) to access external networks.
+
+---
+
+## Key Takeaways
+
+- The Internet connects devices and networks around the world.
+- IP addresses help identify network interfaces and route data.
+- DNS translates domain names into IP addresses.
+- Data travels across networks in smaller units called packets.
+- Public IP addresses enable internet communication, while private IP addresses are used within local networks.
+- TCP/IP provides the foundation for communication between devices.
+
+## What I Learned Today
+
+I understood how devices communicate over the internet, how DNS resolves domain names into IP addresses, and how data travels between clients and servers through network packets. I also learned the difference between public and private IP addresses.
