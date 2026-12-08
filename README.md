@@ -94,3 +94,108 @@ A private IP address is used for communication between devices within a private 
 ## What I Learned Today
 
 I understood how devices communicate over the internet, how DNS resolves domain names into IP addresses, and how data travels between clients and servers through network packets. I also learned the difference between public and private IP addresses.
+
+# Day 03 – Back-of-the-Envelope Estimation 📊
+
+## 1. What is Back-of-the-Envelope Estimation?
+
+Back-of-the-Envelope Estimation is a technique used to calculate approximate system requirements using simple mathematical calculations and assumptions. It helps engineers estimate storage, bandwidth, throughput, latency, and infrastructure requirements without performing complex calculations.
+
+## 2. Why Do We Need Estimation?
+
+Before designing a system, engineers need to understand the expected workload and infrastructure requirements. Estimation helps make informed architectural decisions, identify potential bottlenecks, and choose appropriate technologies.
+
+## 3. Requirement Gathering for Estimation
+
+Before estimating a system, engineers gather important requirements such as the number of users, daily active users (DAU), requests per user, read/write operations, average request size, and expected traffic growth.
+
+These requirements help estimate the resources needed to build and operate the system.
+
+## 4. Important Metrics in System Estimation
+
+### A. Latency
+Latency is the time taken to complete an operation or respond to a request. It helps engineers understand how quickly a system responds to user actions.
+
+### B. Throughput
+Throughput measures the amount of work a system can process within a given time. It is commonly measured in requests per second (RPS) or queries per second (QPS).
+
+### C. Bandwidth
+Bandwidth refers to the maximum amount of data that can be transferred over a network within a given time. It is commonly measured in bits per second (bps).
+
+### D. Read-Heavy vs Write-Heavy Systems
+A read-heavy system performs significantly more read operations than write operations, whereas a write-heavy system receives more write operations. Understanding this workload helps engineers choose suitable databases, caching strategies, and architectures.
+
+## 5. Percentiles in System Design
+
+Percentiles help measure how system performance is experienced across different requests.
+
+### P50 (50th Percentile)
+50% of requests complete within this time. It represents the median response time.
+
+### P95 (95th Percentile)
+95% of requests complete within this time, while the remaining 5% take longer. Companies use P95 to understand the experience of most users, including slower requests.
+
+### P99 (99th Percentile)
+99% of requests complete within this time, while the remaining 1% take longer. It helps identify unusually slow requests and performance bottlenecks.
+
+## 6. General Hardware Latency
+
+Understanding approximate hardware operation times helps engineers estimate system performance and identify bottlenecks.
+
+| Operation | Approximate Latency |
+|---|---:|
+| CPU register access | ~0.3 ns |
+| CPU L1 cache access | ~1 ns |
+| CPU L2 cache access | ~4 ns |
+| CPU L3 cache access | ~10 ns |
+| RAM read | ~100 ns |
+| SSD random read | ~100 µs |
+| HDD disk seek | ~10 ms |
+| Network round trip (same data center) | ~0.5 ms |
+
+*Note: These are illustrative approximations. Actual latency depends on hardware, workload, network distance, and other conditions.*
+
+## 7. Internet Speed and the Speed of Light
+
+Data travels through physical transmission media using electrical signals, radio waves, or light. Although light travels at approximately 300,000 km/s in a vacuum, it travels slower through fiber-optic cables.
+
+Network latency depends on physical distance, transmission medium, routing, and processing delays.
+
+## 8. Understanding Data Measurement Units
+
+Understanding data units is essential for calculating storage and bandwidth requirements.
+
+| Unit | Approximate Conversion |
+|---|---|
+| 1 Byte (B) | 8 bits |
+| 1 KB | 1,000 Bytes |
+| 1 MB | 1,000 KB |
+| 1 GB | 1,000 MB |
+| 1 TB | 1,000 GB |
+
+**Binary approximation:**
+
+- 1 KiB = 1,024 Bytes
+- 1 MiB = 1,024 KiB
+- 1 GiB = 1,024 MiB
+- 1 TiB = 1,024 GiB
+
+## 9. Why Do We Use Approximation?
+
+During system design interviews, engineers use rounded numbers and simplified calculations to estimate system requirements quickly. The objective is to understand the scale of the problem rather than achieve mathematically perfect results.
+
+Approximation saves time and helps engineers focus on architectural decisions and trade-offs.
+
+## Key Takeaways
+
+- Back-of-the-Envelope Estimation helps calculate approximate system requirements.
+- Requirement gathering is the first step before performing estimations.
+- Latency, throughput, and bandwidth are important system performance metrics.
+- Read-heavy and write-heavy workloads influence architectural decisions.
+- P95 and P99 help understand the performance experienced by users.
+- Hardware latency and data measurement units help perform realistic calculations.
+- Approximation makes system design discussions faster and more practical.
+
+## What I Learned Today
+
+I learned how engineers estimate system requirements before designing an architecture. I understood how to calculate approximate latency, throughput, bandwidth, and storage requirements, identify read-heavy and write-heavy systems, and use percentiles to measure system performance.
